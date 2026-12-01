@@ -188,4 +188,4 @@ Related repository cited in the report's annexes: [Martinelli219/proyectoROS](ht
 
 ## License
 
-No license has been declared yet (`package.xml` still contains `TODO`). Until one is added, all rights are reserved by the authors; add a `LICENSE` file (for example MIT or BSD-3) if you want others to reuse the code.
+Released under the [MIT License](LICENSE). The `xsturret_*.launch` files in `src/pckg/launch/` are adapted from the Interbotix turret packages and remain under their upstream license; external dependencies keep their own licenses.

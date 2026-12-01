@@ -188,4 +188,4 @@ Repositorio relacionado citado en los anexos del informe: [Martinelli219/proyect
 
 ## Licencia
 
-Aún no se ha declarado una licencia (`package.xml` todavía dice `TODO`). Hasta que se añada una, todos los derechos quedan reservados a los autores; agrega un archivo `LICENSE` (por ejemplo MIT o BSD-3) si quieres que otros reutilicen el código.
+Publicado bajo la [Licencia MIT](LICENSE). Los archivos `xsturret_*.launch` de `src/pckg/launch/` están adaptados de los paquetes de torretas de Interbotix y conservan su licencia original; las dependencias externas mantienen sus propias licencias.
