@@ -1,0 +1,16 @@
+# catkin build artifacts
+build/
+devel/
+logs/
+install/
+.catkin_tools/
+
+# editor / OS
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# python
+__pycache__/
+*.pyc
